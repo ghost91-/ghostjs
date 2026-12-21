@@ -31,7 +31,7 @@
     "lint-staged": "17.7.1",
     "mongodb": "7.10.1",
     "mongodb-memory-server": "12.1.0",
-    "mongoose": "9.5.0",
+    "mongoose": "9.13.6",
     "ngx-deploy-npm": "9.0.0",
     "nx": "20.0.0",
     "prettier": "3.10.3",
